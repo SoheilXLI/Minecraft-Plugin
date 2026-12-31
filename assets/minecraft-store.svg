@@ -1,0 +1,196 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#15191b"/>
+    <stop offset=".5" stop-color="#090c0e"/>
+    <stop offset="1" stop-color="#171b1e"/>
+  </linearGradient>
+
+  <linearGradient id="steel" x2="1" y2="1">
+    <stop stop-color="#e6e8e9"/>
+    <stop offset=".2" stop-color="#858d91"/>
+    <stop offset=".5" stop-color="#303639"/>
+    <stop offset=".75" stop-color="#b9bec0"/>
+    <stop offset="1" stop-color="#454b4f"/>
+  </linearGradient>
+
+  <linearGradient id="silver" x2="0" y2="1">
+    <stop stop-color="#f2f3f3"/>
+    <stop offset=".5" stop-color="#9da4a7"/>
+    <stop offset="1" stop-color="#51595d"/>
+  </linearGradient>
+
+  <linearGradient id="redMetal" x2="1" y2="1">
+    <stop stop-color="#ff7777"/>
+    <stop offset=".4" stop-color="#a91f27"/>
+    <stop offset="1" stop-color="#390b10"/>
+  </linearGradient>
+
+  <linearGradient id="title" x2="0" y2="1">
+    <stop stop-color="#ffffff"/>
+    <stop offset=".5" stop-color="#c5cacc"/>
+    <stop offset="1" stop-color="#737b7f"/>
+  </linearGradient>
+
+  <radialGradient id="redGlow">
+    <stop stop-color="#c51e2a" stop-opacity=".3"/>
+    <stop offset=".45" stop-color="#a51420" stop-opacity=".12"/>
+    <stop offset="1" stop-color="#a51420" stop-opacity="0"/>
+  </radialGradient>
+
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#aab2b6" stroke-opacity=".065"/>
+    <circle cx="0" cy="0" r="1" fill="#aaa" opacity=".15"/>
+  </pattern>
+
+  <pattern id="brush" width="12" height="12" patternUnits="userSpaceOnUse">
+    <path d="M0 2H12M0 6H12M0 10H12" stroke="#fff" stroke-opacity=".055" stroke-width=".6"/>
+  </pattern>
+
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="25"/>
+  </filter>
+
+  <clipPath id="frame">
+    <rect width="1200" height="520"/>
+  </clipPath>
+</defs>
+
+<g clip-path="url(#frame)">
+
+<!-- BACKGROUND -->
+<rect width="1200" height="520" fill="url(#bg)"/>
+<rect width="1200" height="520" fill="url(#grid)"/>
+
+<!-- RED ATMOSPHERE -->
+<ellipse cx="940" cy="260" rx="270" ry="240" fill="url(#redGlow)"/>
+<ellipse cx="940" cy="260" rx="125" ry="125" fill="#a31420" opacity=".12" filter="url(#glow)"/>
+
+<!-- CORNER METAL: TOP LEFT -->
+<path d="M0 0H250L174 24L118 84L0 144Z" fill="url(#steel)"/>
+<path d="M0 0H250L174 24L0 94Z" fill="url(#brush)"/>
+<path d="M0 144L118 84L174 24L147 112L58 177Z" fill="#171c1f" stroke="#62696d"/>
+<path d="M0 144L147 112L58 177" fill="none" stroke="#d3d7d8" stroke-opacity=".45"/>
+
+<!-- TOP RIGHT -->
+<path d="M1200 0H1020L1076 45L1140 111L1200 148Z" fill="url(#silver)"/>
+<path d="M1200 148L1140 111L1076 45L1104 131L1160 181Z" fill="#1b2124" stroke="#747b7e"/>
+<path d="M1200 84L1076 45L1140 111L1200 148Z" fill="url(#brush)"/>
+
+<!-- BOTTOM LEFT -->
+<path d="M0 520H225L154 480L90 409L0 361Z" fill="url(#steel)"/>
+<path d="M0 361L90 409L154 480L126 393L54 329Z" fill="#171c1f" stroke="#666e72"/>
+
+<!-- BOTTOM RIGHT -->
+<path d="M1200 520H970L1045 474L1114 405L1200 358Z" fill="url(#steel)"/>
+<path d="M1200 358L1114 405L1045 474L1070 391L1147 327Z" fill="#191f22" stroke="#737a7e"/>
+
+<!-- RED METAL ACCENTS -->
+<path d="M0 94L174 24L118 84L0 144Z" fill="#9e2029" opacity=".18"/>
+<path d="M1200 430L1045 474L1114 405L1200 358Z" fill="#a41e29" opacity=".2"/>
+<path d="M0 438L154 480L90 409L0 361Z" fill="#9d1c26" opacity=".12"/>
+
+<!-- STRUCTURAL LINES -->
+<path d="M180 48H1020V472H180Z" fill="none" stroke="#899196" stroke-opacity=".15"/>
+<path d="M180 48H225M180 48V93M1020 48H975M1020 48V93M180 472H225M180 472V427M1020 472H975M1020 472V427" fill="none" stroke="#aeb5b8" stroke-opacity=".6"/>
+
+<!-- BRAND -->
+<text x="88" y="75" fill="#e0e3e4" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="5">SOHEIL</text>
+<path d="M88 91H145" stroke="#a91f29" stroke-width="2"/>
+<text x="155" y="95" fill="#737c80" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">SELECTED PROJECT 002</text>
+
+<text x="1112" y="72" text-anchor="end" fill="#70797d" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">PLUGIN ENGINEERING / 02</text>
+<path d="M1062 85H1112" stroke="#a72b34"/>
+
+<!-- TITLE ACCENT -->
+<path d="M91 183H124" stroke="#b62933" stroke-width="3"/>
+<path d="M91 192H107" stroke="#777f83"/>
+
+<!-- MAIN TITLE -->
+<text x="87" y="260" fill="url(#title)" font-family="Arial,Helvetica,sans-serif" font-size="72" font-weight="900" letter-spacing="-2" textLength="565" lengthAdjust="spacingAndGlyphs">MINECRAFT</text>
+
+<text x="90" y="315" fill="url(#title)" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="800" letter-spacing="5">STORE PLUGIN</text>
+
+<!-- TITLE LINE -->
+<path d="M91 338H600" stroke="#aeb5b8" stroke-opacity=".35"/>
+<path d="M91 338H260" stroke="#b52b35" stroke-width="2"/>
+
+<!-- SUBTITLE -->
+<text x="92" y="374" fill="#cbd0d2" font-family="Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="3">ADVANCED SERVER SHOP SYSTEM</text>
+
+<!-- TECHNICAL SPEC -->
+<text x="92" y="409" fill="#858e92" font-family="Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2">JAVA / SPIGOT / GUI / ECONOMY</text>
+
+<path d="M92 438H570" stroke="#727b7f" stroke-opacity=".4"/>
+<path d="M92 438H142" stroke="#c02a35" stroke-width="2"/>
+
+<text x="92" y="462" fill="#70797d" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">MODULAR / OPTIMIZED / CONFIGURABLE</text>
+
+<!-- MECHANICAL EMBLEM -->
+<g transform="translate(932 255)">
+
+  <!-- Red halo -->
+  <circle r="175" fill="url(#redGlow)"/>
+  <circle r="125" fill="#a91925" opacity=".12" filter="url(#glow)"/>
+
+  <!-- Outer silhouette -->
+  <path d="M0 -177L132 -113L181 0L132 113L0 177L-132 113L-181 0L-132 -113Z" fill="#161c1f" stroke="#747d81" stroke-width="1.5"/>
+  <path d="M0 -155L115 -99L157 0L115 99L0 155L-115 99L-157 0L-115 -99Z" fill="none" stroke="url(#steel)" stroke-width="3"/>
+
+  <!-- Red radial details -->
+  <path d="M0 -155L27 -104L0 -76L-27 -104Z" fill="url(#redMetal)"/>
+  <path d="M154 0L104 27L76 0L104 -27Z" fill="url(#redMetal)"/>
+  <path d="M0 154L27 104L0 76L-27 104Z" fill="url(#redMetal)"/>
+  <path d="M-154 0L-104 27L-76 0L-104 -27Z" fill="url(#redMetal)"/>
+
+  <!-- Inner housing -->
+  <path d="M0 -129L97 -78L131 0L97 78L0 129L-97 78L-131 0L-97 -78Z" fill="#0c1012" stroke="#50595d" stroke-width="1.5"/>
+
+  <!-- Steel segments -->
+  <path d="M-91 -63L-34 -111L-34 -79L-72 -44Z" fill="#c1c7c9"/>
+  <path d="M91 -63L34 -111L34 -79L72 -44Z" fill="#515a5e"/>
+  <path d="M-91 63L-34 111L-34 79L-72 44Z" fill="#515a5e"/>
+  <path d="M91 63L34 111L34 79L72 44Z" fill="#c1c7c9"/>
+
+  <!-- Abstract shop / mechanical core -->
+  <path d="M-83 -28L-30 -83L-30 -28L19 -28L19 -55L83 0L19 55L19 28L-30 28L-30 83L-83 28Z" fill="url(#silver)" stroke="#d8dddf" stroke-opacity=".65"/>
+
+  <!-- Center negative space -->
+  <path d="M-30 -14H43L59 0L43 14H-30Z" fill="#111719"/>
+
+  <!-- Red central core -->
+  <path d="M-13 -13L13 -13L28 0L13 13H-13L-28 0Z" fill="url(#redMetal)" stroke="#ed777b" stroke-opacity=".7"/>
+  <circle r="5" fill="#e4e6e7"/>
+
+  <!-- Mechanical cuts -->
+  <path d="M-82 -29L-48 -29L-30 -47V-28L-62 0L-30 28V47L-48 29H-82Z" fill="#272e31"/>
+  <path d="M82 29L48 29L30 47V28L62 0L30 -28V-47L48 -29H82Z" fill="#272e31"/>
+
+  <!-- Inner ring -->
+  <circle r="111" fill="none" stroke="#8e979b" stroke-opacity=".35" stroke-dasharray="2 7"/>
+
+  <!-- Outer references -->
+  <path d="M0 -188V-172M0 172V188M192 0H176M-192 0H-176" stroke="#b8bec0" stroke-opacity=".65"/>
+  <circle cy="-177" r="2" fill="#d4d8da"/>
+  <circle cy="177" r="2" fill="#d4d8da"/>
+
+  <!-- Red micro indicators -->
+  <circle cx="-145" cy="-145" r="3" fill="#bd303a"/>
+  <circle cx="145" cy="-145" r="3" fill="#bd303a"/>
+  <circle cx="-145" cy="145" r="3" fill="#bd303a"/>
+  <circle cx="145" cy="145" r="3" fill="#bd303a"/>
+
+</g>
+
+<!-- EMBLEM CAPTION -->
+<path d="M822 451H1042" stroke="#899195" stroke-opacity=".35"/>
+<text x="932" y="469" text-anchor="middle" fill="#929b9f" font-family="Arial,sans-serif" font-size="9" letter-spacing="3">SHOP / SYSTEM / CONTROL</text>
+
+<!-- FOOTER -->
+<path d="M88 476H1112" stroke="#a0a8ab" stroke-opacity=".2"/>
+<text x="88" y="496" fill="#697377" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">SOHEIL</text>
+<text x="1112" y="496" text-anchor="end" fill="#a75b60" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">MINECRAFT STORE / 002</text>
+
+</g>
+</svg>
