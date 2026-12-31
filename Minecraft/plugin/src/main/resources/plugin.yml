@@ -1,0 +1,10 @@
+name: SoheilAuction
+version: 1.0.0
+main: ir.soheil.ah.AuctionPlugin
+api-version: '1.21'
+commands:
+  ah--soheil:
+    aliases: [ah]
+    usage: /ah--soheil
+  admin-add:
+    usage: /admin--add <coins>
